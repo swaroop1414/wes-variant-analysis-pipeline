@@ -1,0 +1,87 @@
+# ========================================
+# GitIgnore for WES Variant Calling Project
+# ========================================
+
+# --- System / OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Python cache / environments ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env/
+.venv/
+env/
+*.log
+*.tmp
+
+# --- Conda / Jupyter ---
+.ipynb_checkpoints
+*.conda
+*.yaml~
+*.bak
+*.swp
+
+# --- Compiled / temporary ---
+*.o
+*.out
+*.so
+*.exe
+*.class
+*.jar
+
+# --- Large genomics intermediates (keep VCFs) ---
+*.bam
+*.bai
+*.sam
+*.cram
+*.fai
+*.dict
+*.gzi
+*.idx
+*.tbi
+*.gz.tmp
+*.tar
+*.tar.gz
+*.zip
+
+# --- Local resource and intermediate data ---
+resources/
+tmp/
+scratch/
+cache/
+*.metrics.txt
+*.stats
+*.report
+*.html~
+*.txt~
+*.pdf~
+*.xls~
+*.xlsx~
+*.csv~
+*.table~
+
+# --- FastQC & MultiQC temporary outputs ---
+fastqc_reports/multiqc_data/
+fastqc_reports/*.zip
+
+# --- OS-specific temporary files ---
+ehthumbs.db
+Icon?
+.Spotlight-V100
+.Trashes
+
+# --- Misc backups and swap files ---
+*.bak
+*.old
+*.orig
+*.swp

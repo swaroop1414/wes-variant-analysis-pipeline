@@ -1,0 +1,47 @@
+name: dna_variantcalling
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  # Core language
+  - python=3.11
+
+  # Variant calling stack
+  - gatk4=4.6.*
+  - samtools
+  - bcftools
+  - picard
+  - bedtools
+
+  # Annotation tools
+  - ensembl-vep=111
+  - funcotator-data-sources==1.8  # placeholder, install manually if unavailable
+  - snpeff
+
+  # Plotting & data analysis (used for VCF visualization)
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - openpyxl
+
+  # Utilities
+  - tqdm
+  - pyyaml
+  - click
+  - jinja2
+
+  # MultiQC for QC aggregation
+  - multiqc
+
+  # Jupyter (optional)
+  - jupyterlab
+
+  # Environment and reproducibility tools
+  - pip
+  - pip:
+      - vcfpy
+      - pyvcf
+      - plotly
+      - xlsxwriter
