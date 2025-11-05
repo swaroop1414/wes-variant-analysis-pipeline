@@ -53,7 +53,7 @@ This analysis was performed in a **Conda-managed environment** named `dna_varian
 ### 1. Clone this repository
 
 ```bash
-git https://github.com/swaroop1414/wes-variant-pipeline.git
+git https://github.com/swaroop1414/wes-variant-analysis-pipeline.git
 ```
 
 ### 2. Create the environment
@@ -124,8 +124,8 @@ wes_variant_analysis/
 │   ├── somatic_variants/
 │   └── germline_variants/
 ├── scripts/
-│   ├── run_somatic_pipeline.sh  # (to be added)
-│   └── run_germline_pipeline.sh # (to be added)
+│   ├── run_somatic_pipeline.sh 
+│   └── run_germline_pipeline.sh 
 ├── docs/
 │   ├── somatic_pipeline.md
 │   └── germline_pipeline.md
@@ -138,8 +138,6 @@ wes_variant_analysis/
 
 **Swaroop Bhat**
 MSc Bioinformatics | Garden City University, Bengaluru
-Focus: Data Science and Computational Genomics
-
 ---
 
 ## 🧾 License
